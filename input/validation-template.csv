@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,3 unique assets from 24 records,3 unique assets from 24 records,PASS,output/asset_register.csv
+T02,Missing or empty input,Missing asset identifier must be detected,Missing asset detected,PASS,synthetic_data/missing_asset_test.csv
+T03,Constraint violation,Invalid severity must be detected,critical-extra detected,PASS,synthetic_data/invalid_severity_test.csv
